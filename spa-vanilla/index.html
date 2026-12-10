@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Auth0 Exam SPA</title>
+  <style>
+    body { font-family: monospace; background: #1e1e1e; color: #d4d4d4; padding: 20px; }
+    button { padding: 8px 14px; margin-right: 8px; cursor: pointer; }
+    pre { background: #252526; padding: 12px; border: 1px solid #3c3c3c; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h2>Auth0 Vanilla JS Lab Harness</h2>
+  <div>
+    <button id="btn-login">Login</button>
+    <button id="btn-logout">Logout</button>
+    <button id="btn-token">Get Access Token</button>
+    <button id="btn-api">Call Python API</button>
+  </div>
+  <h3>Status / Decoded Claims</h3>
+  <pre id="output">Ready...</pre>
+
+  <script src="https://cdn.auth0.com/js/auth0-spa-js/2.4/auth0-spa-js.production.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
